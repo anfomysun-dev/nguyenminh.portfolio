@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>🏎️💨 Nguyen Ngoc Minh | F1 Telemetry Portfolio</title>
+
+  <!-- Google Fonts: Racing Sans One (Titles), Orbitron (Telemetry/HUD), Inter (Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Orbitron:wght@600;800;900&family=Racing+Sans+One&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+
+  <!-- Telemetry Top HUD -->
+  <header id="hud" class="telemetry-bar">
+    <div class="hud-item"><span class="label">DRIVER:</span> <span class="val">Nguyen Ngoc Minh</span></div>
+    <div class="hud-item"><span class="label">COMPOUND:</span> <span class="val red">SOFT 🔴</span></div>
+    <div class="hud-item"><span class="label">STATUS:</span> <span class="val green" id="hud-sector">SECTOR 1</span></div>
+  </header>
+
+  <!-- Canvas F1 Racing Car Animation -->
+  <div class="canvas-wrapper">
+    <canvas id="gameCanvas"></canvas>
+  </div>
+
+  <!-- HERO BANNER HEADER -->
+  <div class="hero-header-container">
+    <div class="hero-banner">
+      <img src="./header-bg.jpg" alt="F1 Circuit Header" class="hero-bg-img" onerror="this.src='https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?w=1200&auto=format&fit=crop&q=80'" />
+      <div class="hero-overlay">
+        <div class="hero-content">
+          <span class="hero-tag">🚥 TELEMETRY & DATA PORTFOLIO</span>
+          <h1>FTU ECONOMICS x F1 </h1>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main class="container">
+
+    <!-- SECTOR 1: OVERVIEW -->
+    <section id="about" class="world-section">
+      <div class="sector-header">
+        <span class="sector-code">[SECTOR 1]</span>
+        <h2>🟢 LIGHTS OUT & AWAY WE GO 🏁</h2>
+      </div>
+
+      <div class="card profile-card">
+        <div class="profile-header">
+          <!-- Avatar F1 Driver -->
+          <div class="avatar-container">
+            <img src="./avatar.jpeg" alt="Nguyễn Ngọc Minh" class="avatar-img" onerror="this.src='https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=300&auto=format&fit=crop&q=80'" />
+            <span class="driver-number">#01</span>
+          </div>
+          <div class="profile-title">
+            <h1>Nguyen Ngoc Minh</h1>
+            <p class="subtitle">🏎️ INTERNATIONAL ECONOMICS STUDENT | F1 ANALYST</p>
+            <div class="quick-info">
+              <span>📧 nguyennminh.forwork@gmail.com</span>
+              <span>📍 HANOI, VIETNAM</span>
+            </div>
+          </div>
+        </div>
+
+        <p class="bio">
+          Motivated final-year International Economics and Business student at Foreign Trade University (FTU) with strong analytical skills and a passion for market research, data analysis, and media strategy. Just as an F1 racing team relies on real-time telemetry data to optimize pit-stop strategies, I leverage quantitative tools and data-driven insights to solve complex business problems.
+        </p>
+
+        <a href="#contact" class="btn">ENTER THE PADDOCK 🏁</a>
+      </div>
+    </section>
+
+    <!-- SECTOR 2: ACADEMY -->
+    <section id="education" class="world-section">
+      <div class="sector-header">
+        <span class="sector-code">[SECTOR 2]</span>
+        <h2>🏆 DRIVER ACADEMY 🛞</h2>
+      </div>
+
+      <div class="card">
+        <div class="card-head-flex">
+          <h3>🎓 FOREIGN TRADE UNIVERSITY (FTU)</h3>
+          <span class="badge">2023 - 2027</span>
+        </div>
+        <p class="highlight-text"><strong>MAJOR:</strong> INTERNATIONAL ECONOMICS AND BUSINESS</p>
+        <p class="highlight-text"><strong>GPA:</strong> <span class="yellow-text">3.67 / 4.0</span> (8.62 / 10)</p>
+      </div>
+    </section>
+
+    <!-- SECTOR 3: TRACK RECORD -->
+    <section id="experience" class="world-section">
+      <div class="sector-header">
+        <span class="sector-code">[SECTOR 3]</span>
+        <h2>⏱️ TRACK RECORD & PROJECTS 🏁</h2>
+      </div>
+
+      <div class="card">
+        <h3>💼 PROFESSIONAL EXPERIENCE</h3>
+        
+        <div class="timeline-item">
+          <div class="item-header">
+            <h4>📦 IMPORT INTERN — BAC MIEN TRUNG INVESTMENT & TRADING JSC</h4>
+            <span class="time-tag">2025 - 2026</span>
+          </div>
+          <p class="desc">• Analyzed international supplier quotations, calculated import cost structures, coordinated with logistics partners, and completed customs clearance procedures.</p>
+        </div>
+
+        <div class="timeline-item">
+          <div class="item-header">
+            <h4>🎙️ FOUNDER & CONTENT CREATOR — ANFOMY</h4>
+            <span class="time-tag">2025 - PRESENT</span>
+          </div>
+          <p class="desc">• Developed and managed a specialized content community sharing technical analysis and race strategies in Formula 1 (11,000+ followers).</p>
+          <p class="desc">• Partnered on media collaborations with major platforms including TV360 and Onion Gaming.</p>
+        </div>
+
+        <h3 style="margin-top: 35px; margin-bottom: 15px;">📊 ACADEMIC & RESEARCH PROJECTS</h3>
+        
+        <div class="project-list-text">
+          <div class="project-text-card">
+            <h5>📈 USD/VND EXCHANGE RATE FORECASTING (ARIMA)</h5>
+            <p>Applied ARIMA time-series modeling to analyze macroeconomic econometrics and forecast exchange rate volatility.</p>
+          </div>
+
+          <div class="project-text-card">
+            <h5>☕ HIGHLANDS COFFEE MARKET EXPANSION</h5>
+            <p>Developed a strategic Marketing Mix plan for brand penetration into the South Korean market.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECTOR 4: SPECS & SKILLS -->
+    <section id="skills" class="world-section">
+      <div class="sector-header">
+        <span class="sector-code">[SECTOR 4]</span>
+        <h2>🔧 CAR SETUP & SPECS 🛞</h2>
+      </div>
+
+      <div class="card">
+        <h3>⚡ TECHNICAL SKILLS & COMPETENCIES</h3>
+
+        <div class="skill-item">
+          <div class="skill-info">
+            <span>📊 DATA ANALYSIS & TIME SERIES FORECASTING (ARIMA)</span>
+            <span class="percent">85%</span>
+          </div>
+          <div class="skill-bar"><div class="skill-fill" style="width: 85%"></div></div>
+        </div>
+
+        <div class="skill-item">
+          <div class="skill-info">
+            <span>📚 MARKET RESEARCH & ACADEMIC ANALYSIS</span>
+            <span class="percent">90%</span>
+          </div>
+          <div class="skill-bar"><div class="skill-fill" style="width: 90%"></div></div>
+        </div>
+
+        <div class="skill-item">
+          <div class="skill-info">
+            <span>🚢 IMPORT-EXPORT OPERATIONS & LOGISTICS</span>
+            <span class="percent">80%</span>
+          </div>
+          <div class="skill-bar"><div class="skill-fill" style="width: 80%"></div></div>
+        </div>
+
+        <div class="skill-item">
+          <div class="skill-info">
+            <span>🎯 BRAND MANAGEMENT & MARKETING STRATEGY</span>
+            <span class="percent">85%</span>
+          </div>
+          <div class="skill-bar"><div class="skill-fill" style="width: 85%"></div></div>
+        </div>
+
+        <div class="skill-item">
+          <div class="skill-info">
+            <span>💻 HTML / CSS / JS & OFFICE SOFTWARE</span>
+            <span class="percent">75%</span>
+          </div>
+          <div class="skill-bar"><div class="skill-fill" style="width: 75%"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTOR 5: PADDOCK GALLERY -->
+    <section id="gallery" class="world-section">
+      <div class="sector-header">
+        <span class="sector-code">[SECTOR 5]</span>
+        <h2>📸 PADDOCK GALLERY 🏎️</h2>
+      </div>
+
+      <div class="card">
+        <h3>📸 FORMULA 1 GALLERY</h3>
+        <p class="bio" style="margin-bottom: 15px;"></p>
+        
+        <div class="gallery-grid">
+          <div class="gallery-item">
+            <img src="./gallery-1.jpg" alt="Gallery 1" onerror="this.src='https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=500&auto=format&fit=crop&q=60'" />
+            <div class="gallery-caption">🎓 F1 TRACK</div>
+          </div>
+          <div class="gallery-item">
+            <img src="./gallery-2.jpg" alt="Gallery 2" onerror="this.src='https://images.unsplash.com/photo-1511578314322-379afb476865?w=500&auto=format&fit=crop&q=60'" />
+            <div class="gallery-caption">🏆 HAAS DRIVER</div>
+          </div>
+          <div class="gallery-item">
+            <img src="./gallery-3.jpg" alt="Gallery 3" onerror="this.src='https://images.unsplash.com/photo-1542744094-3a317272018a?w=500&auto=format&fit=crop&q=60'" />
+            <div class="gallery-caption">🎙️ RB21</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PIT WALL: CONTACT -->
+    <section id="contact" class="world-section">
+      <div class="sector-header">
+        <span class="sector-code">[PIT WALL]</span>
+        <h2>📻 BOX, BOX! 🛑</h2>
+      </div>
+
+      <div class="card text-center">
+        <h3>🏁 TEAM RADIO COMMUNICATIONS</h3>
+        <p class="bio">Open for new professional career opportunities, analytical projects, and strategic partnerships.</p>
+        
+        <div class="contact-buttons">
+          <a href="mailto:nguyennminh.forwork@gmail.com" class="btn">📻 TEAM RADIO (EMAIL)</a>
+          <a href="tel:+84856552707" class="btn">📞 DIRECT CALL (+84 856 552 707)</a>
+          <a href="https://www.linkedin.com/in/minh-nguy%E1%BB%85n-a6b949314" target="_blank" rel="noopener noreferrer" class="btn">💼 PADDOCK (LINKEDIN)</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="./main.js"></script>
+</body>
+</html>
