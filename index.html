@@ -5,39 +5,42 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>🏎️💨 Nguyen Ngoc Minh | F1 Telemetry Portfolio</title>
 
-  <!-- Google Fonts: Racing Sans One (Titles), Orbitron (Telemetry/HUD), Inter (Body) -->
+  <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Orbitron:wght@600;800;900&family=Racing+Sans+One&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Racing+Sans+One&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="./style.css" />
 </head>
 <body>
 
+  <!-- Static F1 Car Cursor -->
+  <div id="f1-cursor" class="f1-cursor">🏎️</div>
+
   <!-- Telemetry Top HUD -->
   <header id="hud" class="telemetry-bar">
     <div class="hud-item"><span class="label">DRIVER:</span> <span class="val">Nguyen Ngoc Minh</span></div>
     <div class="hud-item"><span class="label">COMPOUND:</span> <span class="val red">SOFT 🔴</span></div>
-    <div class="hud-item"><span class="label">STATUS:</span> <span class="val green" id="hud-sector">SECTOR 1</span></div>
+    <div class="hud-item"><span class="label">TELEMETRY:</span> <span class="val green" id="hud-sector">SECTOR 1</span></div>
   </header>
 
-  <!-- Canvas F1 Racing Car Animation -->
+  <!-- Canvas F1 Racing Animation -->
   <div class="canvas-wrapper">
     <canvas id="gameCanvas"></canvas>
   </div>
 
   <!-- HERO BANNER HEADER -->
-  <div class="hero-header-container">
+  <header class="hero-header-container">
     <div class="hero-banner">
       <img src="./header-bg.jpg" alt="F1 Circuit Header" class="hero-bg-img" onerror="this.src='https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?w=1200&auto=format&fit=crop&q=80'" />
       <div class="hero-overlay">
         <div class="hero-content">
           <span class="hero-tag">🚥 TELEMETRY & DATA PORTFOLIO</span>
-          <h1>FTU ECONOMICS x F1 </h1>
+          <h1>FTU ECONOMICS x FORMULA 1</h1>
         </div>
       </div>
     </div>
-  </div>
+  </header>
 
   <main class="container">
 
@@ -50,9 +53,8 @@
 
       <div class="card profile-card">
         <div class="profile-header">
-          <!-- Avatar F1 Driver -->
           <div class="avatar-container">
-            <img src="./avatar.jpeg" alt="Nguyễn Ngọc Minh" class="avatar-img" onerror="this.src='https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=300&auto=format&fit=crop&q=80'" />
+            <img src="./avatar.jpeg" alt="Nguyen Ngoc Minh" class="avatar-img" onerror="this.src='https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=300&auto=format&fit=crop&q=80'" />
             <span class="driver-number">#01</span>
           </div>
           <div class="profile-title">
@@ -60,13 +62,14 @@
             <p class="subtitle">🏎️ INTERNATIONAL ECONOMICS STUDENT | F1 ANALYST</p>
             <div class="quick-info">
               <span>📧 nguyennminh.forwork@gmail.com</span>
-              <span>📍 HANOI, VIETNAM</span>
+              <span>📞 +84 856 552 707</span>
+              <span>📍 Lang Thuong, Ha Noi</span>
             </div>
           </div>
         </div>
 
         <p class="bio">
-          Motivated final-year International Economics and Business student at Foreign Trade University (FTU) with strong analytical skills and a passion for market research, data analysis, and media strategy. Just as an F1 racing team relies on real-time telemetry data to optimize pit-stop strategies, I leverage quantitative tools and data-driven insights to solve complex business problems.
+          Motivated final-year International Economics and Business student at Foreign Trade University with strengths in business and marketing. Seeking an internship in the banking or e-commerce field to apply my knowledge, gain hands-on experience, and develop my skills through continuous learning and professional growth.
         </p>
 
         <a href="#contact" class="btn">ENTER THE PADDOCK 🏁</a>
@@ -82,15 +85,28 @@
 
       <div class="card">
         <div class="card-head-flex">
-          <h3>🎓 FOREIGN TRADE UNIVERSITY (FTU)</h3>
+          <div class="company-brand">
+            <img src="./logo-ftu.png" alt="FTU Logo" class="org-logo" onerror="this.src='https://via.placeholder.com/40/ff1801/ffffff?text=FTU'" />
+            <h3>🎓 FOREIGN TRADE UNIVERSITY (FTU)</h3>
+          </div>
           <span class="badge">2023 - 2027</span>
         </div>
         <p class="highlight-text"><strong>MAJOR:</strong> INTERNATIONAL ECONOMICS AND BUSINESS</p>
-        <p class="highlight-text"><strong>GPA:</strong> <span class="yellow-text">3.67 / 4.0</span> (8.62 / 10)</p>
+        <p class="highlight-text"><strong>ESTIMATED GRADUATION:</strong> APRIL 2027</p>
+        <p class="highlight-text"><strong>GPA:</strong> <span class="yellow-text">3.63 / 4.0</span> (~8.54 / 10)</p>
+
+        <h4 class="sub-heading margin-top-md">📚 EXCELLENT COURSES (4.0 / 4.0)</h4>
+        <div class="courses-grid">
+          <span class="course-chip">Taxation & Vietnamese Tax System</span>
+          <span class="course-chip">Research Methods in Economics & Business</span>
+          <span class="course-chip">International Trade Transactions</span>
+          <span class="course-chip">Brand Management in International Business</span>
+          <span class="course-chip">International Business Operations</span>
+        </div>
       </div>
     </section>
 
-    <!-- SECTOR 3: TRACK RECORD -->
+    <!-- SECTOR 3: TRACK RECORD & PROJECTS -->
     <section id="experience" class="world-section">
       <div class="sector-header">
         <span class="sector-code">[SECTOR 3]</span>
@@ -98,37 +114,101 @@
       </div>
 
       <div class="card">
-        <h3>💼 PROFESSIONAL EXPERIENCE</h3>
+        <h3 class="section-title">💼 PROFESSIONAL WORK EXPERIENCE</h3>
         
+        <!-- Job 1 -->
         <div class="timeline-item">
           <div class="item-header">
-            <h4>📦 IMPORT INTERN — BAC MIEN TRUNG INVESTMENT & TRADING JSC</h4>
+            <div class="company-brand">
+              <img src="./logo-btm.png" alt="BTM JSC Logo" class="org-logo" onerror="this.src='https://via.placeholder.com/35/ff1801/ffffff?text=BTM'" />
+              <h4>📦 IMPORT INTERN — BAC MIEN TRUNG CONSTRUCTION INVESTMENT & TRADING JSC</h4>
+            </div>
             <span class="time-tag">2025 - 2026</span>
           </div>
-          <p class="desc">• Analyzed international supplier quotations, calculated import cost structures, coordinated with logistics partners, and completed customs clearance procedures.</p>
+          <p class="desc">• Assisted in supplier sourcing, product evaluation, quotation analysis, and import cost calculations for international procurement activities.</p>
+          <p class="desc">• Coordinated import procedures from documentation and logistics tracking to customs clearance, delivery, payment, and document archiving.</p>
         </div>
 
+        <!-- Job 2 (No Logo) -->
+        <div class="timeline-item">
+          <div class="item-header">
+            <h4>✏️ PRIVATE TUTOR — ENGLISH & MATHEMATICS</h4>
+            <span class="time-tag">2023 - PRESENT (3 YEARS)</span>
+          </div>
+          <p class="desc">• Designed customized lesson plans for English and Mathematics, improving students' analytical skills, exam performance, and fundamental comprehension.</p>
+          <p class="desc">• Built effective communication strategies, adapted teaching methodologies to individual learning paces, and fostered critical thinking.</p>
+        </div>
+
+        <!-- Job 3 (No Logo) -->
         <div class="timeline-item">
           <div class="item-header">
             <h4>🎙️ FOUNDER & CONTENT CREATOR — ANFOMY</h4>
             <span class="time-tag">2025 - PRESENT</span>
           </div>
-          <p class="desc">• Developed and managed a specialized content community sharing technical analysis and race strategies in Formula 1 (11,000+ followers).</p>
-          <p class="desc">• Partnered on media collaborations with major platforms including TV360 and Onion Gaming.</p>
+          <p class="desc">• Built and managed a specialized Formula 1 content community reaching 11,000+ followers.</p>
+          <p class="desc">• Created technical analysis & race strategies content; partnered with Onion Gaming and TV360 on media projects.</p>
         </div>
 
-        <h3 style="margin-top: 35px; margin-bottom: 15px;">📊 ACADEMIC & RESEARCH PROJECTS</h3>
+        <!-- Job 4 -->
+        <div class="timeline-item">
+          <div class="item-header">
+            <div class="company-brand">
+              <img src="./logo-fil.jpg" alt="FIL Music Logo" class="org-logo" onerror="this.src='https://via.placeholder.com/35/10b981/ffffff?text=FIL'" />
+              <h4>🎬 TRANSLATOR & VIDEO EDITOR — FALL IN LUV MUSIC CHANNEL</h4>
+            </div>
+            <span class="time-tag">2019 - PRESENT</span>
+          </div>
+          <p class="desc">• Created localized music content through translation and video editing for multi-platform distribution.</p>
+          <p class="desc">• Contributed to channel reaching over 1M+ YouTube subscribers and 2.5M+ Facebook followers.</p>
+        </div>
+
+        <!-- CLEAN ACADEMIC PROJECTS SECTION (NO IMAGES) -->
+        <h3 class="section-title margin-top-lg">📊 ACADEMIC RESEARCH PROJECTS</h3>
         
-        <div class="project-list-text">
-          <div class="project-text-card">
-            <h5>📈 USD/VND EXCHANGE RATE FORECASTING (ARIMA)</h5>
-            <p>Applied ARIMA time-series modeling to analyze macroeconomic econometrics and forecast exchange rate volatility.</p>
+        <div class="project-grid">
+          <!-- Project 1 -->
+          <div class="project-card-clean">
+            <div class="project-head">
+              <span class="project-tag">QUALITATIVE RESEARCH</span>
+            </div>
+            <h5>🛍️ E-Commerce Product Diversity</h5>
+            <p>Impact of Product Diversity on Consumer Purchasing Behavior across E-commerce Platforms in Vietnam (Qualitative research with 40 participants).</p>
           </div>
 
-          <div class="project-text-card">
-            <h5>☕ HIGHLANDS COFFEE MARKET EXPANSION</h5>
-            <p>Developed a strategic Marketing Mix plan for brand penetration into the South Korean market.</p>
+          <!-- Project 2 -->
+          <div class="project-card-clean">
+            <div class="project-head">
+              <span class="project-tag">ECONOMETRICS</span>
+            </div>
+            <h5>📈 USD/VND Exchange Rate Forecasting</h5>
+            <p>Applied ARIMA time-series modeling to forecast USD/VND exchange rates for international trade & risk management decision-making.</p>
           </div>
+
+          <!-- Project 3 -->
+          <div class="project-card-clean">
+            <div class="project-head">
+              <span class="project-tag">MARKETING</span>
+            </div>
+            <h5>☕ Highlands Coffee South Korea Expansion</h5>
+            <p>Analyzed international marketing environment and market entry strategy for Highlands canned milk coffee penetration into South Korea.</p>
+          </div>
+        </div>
+
+        <!-- VOLUNTEER ACTIVITIES -->
+        <h3 class="section-title margin-top-lg">🤝 VOLUNTEER & COMMUNITY ACTIVITIES</h3>
+        <div class="timeline-item">
+          <div class="item-header">
+            <h4>🙋 STUDENT VOLUNTEER — SCHOOL OF ECONOMICS AND BUSINESS (FTU)</h4>
+            <span class="time-tag">2024</span>
+          </div>
+          <p class="desc">• Assisted incoming students with enrollment procedures, guided campus tours, and facilitated orientation events.</p>
+        </div>
+        <div class="timeline-item">
+          <div class="item-header">
+            <h4>📢 MEDIA TEAM MEMBER — HAMRONG ENGLISH CLUB</h4>
+            <span class="time-tag">2020</span>
+          </div>
+          <p class="desc">• Produced educational English content and supported execution of club events and seasonal campaigns.</p>
         </div>
 
       </div>
@@ -142,19 +222,11 @@
       </div>
 
       <div class="card">
-        <h3>⚡ TECHNICAL SKILLS & COMPETENCIES</h3>
+        <h3>⚡ TECHNICAL & HARD SKILLS</h3>
 
         <div class="skill-item">
           <div class="skill-info">
-            <span>📊 DATA ANALYSIS & TIME SERIES FORECASTING (ARIMA)</span>
-            <span class="percent">85%</span>
-          </div>
-          <div class="skill-bar"><div class="skill-fill" style="width: 85%"></div></div>
-        </div>
-
-        <div class="skill-item">
-          <div class="skill-info">
-            <span>📚 MARKET RESEARCH & ACADEMIC ANALYSIS</span>
+            <span>💻 MICROSOFT OFFICE, CANVA & DIGITAL TOOLS</span>
             <span class="percent">90%</span>
           </div>
           <div class="skill-bar"><div class="skill-fill" style="width: 90%"></div></div>
@@ -162,15 +234,15 @@
 
         <div class="skill-item">
           <div class="skill-info">
-            <span>🚢 IMPORT-EXPORT OPERATIONS & LOGISTICS</span>
-            <span class="percent">80%</span>
+            <span>📝 BUSINESS DOCUMENTATION & ACADEMIC RESEARCH</span>
+            <span class="percent">90%</span>
           </div>
-          <div class="skill-bar"><div class="skill-fill" style="width: 80%"></div></div>
+          <div class="skill-bar"><div class="skill-fill" style="width: 90%"></div></div>
         </div>
 
         <div class="skill-item">
           <div class="skill-info">
-            <span>🎯 BRAND MANAGEMENT & MARKETING STRATEGY</span>
+            <span>📊 DATA SYNTHESIS, ORGANIZATION & TIME SERIES (ARIMA)</span>
             <span class="percent">85%</span>
           </div>
           <div class="skill-bar"><div class="skill-fill" style="width: 85%"></div></div>
@@ -178,15 +250,23 @@
 
         <div class="skill-item">
           <div class="skill-info">
-            <span>💻 HTML / CSS / JS & OFFICE SOFTWARE</span>
-            <span class="percent">75%</span>
+            <span>🗣️ ENGLISH & MATH INSTRUCTION / COMMUNICATION</span>
+            <span class="percent">88%</span>
           </div>
-          <div class="skill-bar"><div class="skill-fill" style="width: 75%"></div></div>
+          <div class="skill-bar"><div class="skill-fill" style="width: 88%"></div></div>
+        </div>
+
+        <div class="skill-item">
+          <div class="skill-info">
+            <span>🎬 VIDEO EDITING (CAPCUT, FILMORA) & CONTENT CREATION</span>
+            <span class="percent">85%</span>
+          </div>
+          <div class="skill-bar"><div class="skill-fill" style="width: 85%"></div></div>
         </div>
       </div>
     </section>
 
-    <!-- SECTOR 5: PADDOCK GALLERY -->
+    <!-- SECTOR 5: GALLERY -->
     <section id="gallery" class="world-section">
       <div class="sector-header">
         <span class="sector-code">[SECTOR 5]</span>
@@ -194,20 +274,19 @@
       </div>
 
       <div class="card">
-        <h3>📸 FORMULA 1 GALLERY</h3>
-        <p class="bio" style="margin-bottom: 15px;"></p>
+        <h3>📸 FORMULA 1 & CREATIVE GALLERY</h3>
         
         <div class="gallery-grid">
           <div class="gallery-item">
-            <img src="./gallery-1.jpg" alt="Gallery 1" onerror="this.src='https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=500&auto=format&fit=crop&q=60'" />
+            <img src="./gallery-1.jpg" alt="F1 Track" onerror="this.src='https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=500&auto=format&fit=crop&q=60'" />
             <div class="gallery-caption">🎓 F1 TRACK</div>
           </div>
           <div class="gallery-item">
-            <img src="./gallery-2.jpg" alt="Gallery 2" onerror="this.src='https://images.unsplash.com/photo-1511578314322-379afb476865?w=500&auto=format&fit=crop&q=60'" />
+            <img src="./gallery-2.jpg" alt="Haas Driver" onerror="this.src='https://images.unsplash.com/photo-1511578314322-379afb476865?w=500&auto=format&fit=crop&q=60'" />
             <div class="gallery-caption">🏆 HAAS DRIVER</div>
           </div>
           <div class="gallery-item">
-            <img src="./gallery-3.jpg" alt="Gallery 3" onerror="this.src='https://images.unsplash.com/photo-1542744094-3a317272018a?w=500&auto=format&fit=crop&q=60'" />
+            <img src="./gallery-3.jpg" alt="RB21 Car" onerror="this.src='https://images.unsplash.com/photo-1542744094-3a317272018a?w=500&auto=format&fit=crop&q=60'" />
             <div class="gallery-caption">🎙️ RB21</div>
           </div>
         </div>
@@ -223,7 +302,7 @@
 
       <div class="card text-center">
         <h3>🏁 TEAM RADIO COMMUNICATIONS</h3>
-        <p class="bio">Open for new professional career opportunities, analytical projects, and strategic partnerships.</p>
+        <p class="bio">Open for banking, e-commerce internship opportunities, analytical projects, and marketing partnerships.</p>
         
         <div class="contact-buttons">
           <a href="mailto:nguyennminh.forwork@gmail.com" class="btn">📻 TEAM RADIO (EMAIL)</a>
